@@ -1,6 +1,6 @@
-# Hi there, I'm Amro Bekalu! 👋 🇪🇹
+# Hi there, I'm Aemro Bekalu! 👋 🇪🇹
 
-I'm a **Software Engineering Graduate** & **Frontend Developer** from Ethiopia. I specialize in building responsive, accessible, and dynamic full-stack web applications using **React, Next.js, Tailwind CSS, and Supabase**.
+I'm a **Software Engineering Graduate** & **Frontend Developer** from Ethiopia. I specialize in building responsive, accessible, and dynamic frontend web applications using **React, Next.js, TypeScript, Tailwind CSS, and Supabase**.
 
 I love translating complex design concepts into clean, performant code and continuously sharpening my craft through real-world projects.
 
@@ -9,6 +9,7 @@ I love translating complex design concepts into clean, performant code and conti
 ### 🚀 Tech Stack & Tools
 
 **Languages & Frameworks**
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
@@ -33,13 +34,11 @@ I love translating complex design concepts into clean, performant code and conti
 ---
 
 ### 🛠 What I’m Up To
-- 💻 Building modern web applications with focus on **UI/UX, state management, and accessibility**.
+- 💻 Building modern frontend web applications with focus on **UI/UX, TypeScript, state management, and accessibility**.
 - 🏆 Tackling complex frontend challenges on **Frontend Mentor**.
-- ⚡ Constantly expanding my skills in the **React & Next.js ecosystem**.
+- ⚡ Constantly expanding my skills in the **React, Next.js, and TypeScript ecosystem**.
 
 ---
 
 ### 📬 Connect with Me
 - **Twitter:** [Twitter](https://x.com/Aemro112)
-
-
